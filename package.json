@@ -1,0 +1,19 @@
+{
+  "name": "celo-pos-dapp",
+  "version": "1.0.0",
+  "description": "Mobile POS DApp for crypto payments on Celo network",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.js --network alfajores"
+  },
+  "dependencies": {
+    "@celo/contractkit": "^1.10.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
